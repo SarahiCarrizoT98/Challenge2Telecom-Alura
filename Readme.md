@@ -215,7 +215,7 @@ o desde VS Code, y ejecutar las celdas en orden secuencial.
 Para obtener los mismos resultados, se recomienda ejecutar todas las celdas desde el inicio sin omitir pasos intermedios.
 
 ## 👤 Autor
-Carrizo Trekp Sarahi
+Carrizo Trejo Sarahi
 
 📅 Año: 2026  
 📍 Proyecto educativo — *Análisis predictivo para retención de clientes* 
